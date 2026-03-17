@@ -1,0 +1,9 @@
+# Ignorar arquivos de saída
+*.xlsx
+*.png
+
+# Ignorar pastas de sistema
+__pycache__/
+
+# SEGURANÇA: Não subir chaves de API
+.env
